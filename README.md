@@ -31,7 +31,8 @@ $$
 ## Chronology
 
 - **13 July 2026.** This repository is created and the manuscript is made public (first commit [`5f00aa94bc`](https://github.com/ronut01/erdos-problem-1002-cauchy-limit/commit/5f00aa94bc6a725e8e93332e0d71b17752936100), 06:33 UTC). This is the first public disclosure of a proof of Erdős Problem 1002. The original release is kept unchanged on the `main` branch.
-- **21 July 2026.** Shouqiao Wang publishes an independent proof with a Lean 4 formalization, the first formalization of the result ([ShouqiaoW/erdos](https://github.com/ShouqiaoW/erdos/commit/387fa90aa7797f4184c54f85b5f2c1d76ef8d536)). The two proofs use different methods, and each author has publicly acknowledged the other's independence.
+- **21 July 2026.** Shouqiao Wang publishes an independent proof ([ShouqiaoW/erdos `387fa90aa7`](https://github.com/ShouqiaoW/erdos/commit/387fa90aa7797f4184c54f85b5f2c1d76ef8d536)). The two proofs use different methods, and each author has publicly acknowledged the other's independence.
+- **24 July 2026.** Wang adds a Lean 4 formalization of his proof, the first formalization of the result ([`a4ae3a7cf4`](https://github.com/ShouqiaoW/erdos/commit/a4ae3a7cf494331ab5b297c4680456c95aa38a3b)).
 - **23 August 2026.** A Lean 4 formalization of this manuscript's proof is completed.
 
 ## Review and formalization
