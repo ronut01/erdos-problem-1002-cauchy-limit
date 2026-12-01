@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the manuscript as below."
+type: article
+title: "A Cauchy Limit for a Sawtooth Sum"
+abstract: >-
+  For α uniform on (0,1), the normalized sawtooth sum
+  (1 / log n) * sum_{k <= n} (1/2 - {k α}) converges in distribution to the
+  Cauchy law of scale 1/(2π). This answers Erdős Problem 1002.
+authors:
+  - family-names: Kwon
+    given-names: Sangyoon
+repository-code: "https://github.com/ronut01/erdos-problem-1002-cauchy-limit"
+date-released: "2026-07-13"
+keywords:
+  - Erdős Problem 1002
+  - uniform distribution modulo one
+  - continued fractions
+  - Cauchy distribution
+references:
+  - type: software
+    title: "A Lean 4 formalization of Erdős Problem 1002: a Cauchy limit for a sawtooth sum"
+    authors:
+      - family-names: Kwon
+        given-names: Sangyoon
+      - family-names: Mian
+        given-names: Ibrahim
+      - family-names: Siddique
+        given-names: Shayaan
+    year: 2026
+    url: "https://github.com/ronut01/erdos1002-lean"
