@@ -26,6 +26,12 @@ $$
 
 - `erdos1002_cauchy_limit.pdf` — compiled manuscript
 - `erdos1002_cauchy_limit.tex` — LaTeX source
+- `referee_report_2026-08-01.pdf` — referee report by Ibby Mian and Shayaan Siddique (Millennium Research), dated 1 August 2026
+
+## Review and formalization
+
+- The referee report above is an AI-assisted, human-adjudicated line-by-line audit of the manuscript as it stood on 1 August 2026. Its verdict was "sound", with one expositional imprecision at display (55) and seven cosmetic notes. It was completed before its authors began collaborating on the Lean formalization. Their accompanying verification report is at <https://github.com/ibrahimmian36/Tesserarius/blob/main/reports/erdos-1002.md>.
+- A Lean 4 formalization of the proof is at <https://github.com/ronut01/erdos1002-lean>.
 
 ## AI-use disclosure
 
