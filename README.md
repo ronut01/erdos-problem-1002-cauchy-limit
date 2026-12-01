@@ -28,6 +28,12 @@ $$
 - `erdos1002_cauchy_limit.tex` — LaTeX source
 - `referee_report_2026-08-01.pdf` — referee report by Ibby Mian and Shayaan Siddique (Millennium Research), dated 1 August 2026
 
+## Chronology
+
+- **13 July 2026.** This repository is created and the manuscript is made public (first commit [`5f00aa94bc`](https://github.com/ronut01/erdos-problem-1002-cauchy-limit/commit/5f00aa94bc6a725e8e93332e0d71b17752936100), 06:33 UTC). This is the first public disclosure of a proof of Erdős Problem 1002. The original release is kept unchanged on the `main` branch.
+- **21 July 2026.** Shouqiao Wang publishes an independent proof with a Lean 4 formalization, the first formalization of the result ([ShouqiaoW/erdos](https://github.com/ShouqiaoW/erdos/commit/387fa90aa7797f4184c54f85b5f2c1d76ef8d536)). The two proofs use different methods, and each author has publicly acknowledged the other's independence.
+- **23 August 2026.** A Lean 4 formalization of this manuscript's proof is completed.
+
 ## Review and formalization
 
 - The referee report above is an AI-assisted, human-adjudicated line-by-line audit of the manuscript as it stood on 1 August 2026. Its verdict was "sound", with one expositional imprecision at display (55) and seven cosmetic notes. It was completed before its authors began collaborating on the Lean formalization. Their accompanying verification report is at <https://github.com/ibrahimmian36/Tesserarius/blob/main/reports/erdos-1002.md>.
