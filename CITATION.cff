@@ -9,6 +9,7 @@ abstract: >-
 authors:
   - family-names: Kwon
     given-names: Sangyoon
+    orcid: "https://orcid.org/0009-0008-3964-7668"
 repository-code: "https://github.com/ronut01/erdos-problem-1002-cauchy-limit"
 date-released: "2026-07-13"
 keywords:
@@ -22,6 +23,7 @@ references:
     authors:
       - family-names: Kwon
         given-names: Sangyoon
+        orcid: "https://orcid.org/0009-0008-3964-7668"
       - family-names: Mian
         given-names: Ibrahim
       - family-names: Siddique
