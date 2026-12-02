@@ -12,6 +12,17 @@ authors:
     orcid: "https://orcid.org/0009-0008-3964-7668"
 repository-code: "https://github.com/ronut01/erdos-problem-1002-cauchy-limit"
 date-released: "2026-07-13"
+doi: 10.5281/zenodo.24737672
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24737672
+    description: "Concept DOI for all archived versions"
+  - type: doi
+    value: 10.5281/zenodo.24737691
+    description: "v11, the reviewed manuscript"
+  - type: doi
+    value: 10.5281/zenodo.24737673
+    description: "v1.0, the original public release of 13 July 2026"
 keywords:
   - Erdős Problem 1002
   - uniform distribution modulo one
