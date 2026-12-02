@@ -12,6 +12,7 @@ authors:
     orcid: "https://orcid.org/0009-0008-3964-7668"
 repository-code: "https://github.com/ronut01/erdos-problem-1002-cauchy-limit"
 date-released: "2026-07-13"
+license: CC-BY-4.0
 doi: 10.5281/zenodo.24737672
 identifiers:
   - type: doi

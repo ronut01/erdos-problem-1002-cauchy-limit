@@ -28,6 +28,10 @@ $$
 - `erdos1002_cauchy_limit.tex` — LaTeX source
 - `referee_report_2026-08-01.pdf` — referee report by Ibby Mian and Shayaan Siddique (Millennium Research), dated 1 August 2026
 
+## Licence
+
+The manuscript and its LaTeX source (`erdos1002_cauchy_limit.pdf`, `erdos1002_cauchy_limit.tex`) and this README are © Sangyoon Kwon and are licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0); see `LICENSE`. The referee report `referee_report_2026-08-01.pdf` is the work of its authors, Ibby Mian and Shayaan Siddique, and is included with their permission; it is not covered by this licence.
+
 ## Archived releases and DOIs
 
 - All versions (concept DOI): [10.5281/zenodo.24737672](https://doi.org/10.5281/zenodo.24737672)
