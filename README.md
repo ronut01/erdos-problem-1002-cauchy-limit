@@ -28,6 +28,14 @@ $$
 - `erdos1002_cauchy_limit.tex` — LaTeX source
 - `referee_report_2026-08-01.pdf` — referee report by Ibby Mian and Shayaan Siddique (Millennium Research), dated 1 August 2026
 
+## Archived releases and DOIs
+
+- All versions (concept DOI): [10.5281/zenodo.24737672](https://doi.org/10.5281/zenodo.24737672)
+- v11, the reviewed manuscript on this branch: [10.5281/zenodo.24737691](https://doi.org/10.5281/zenodo.24737691)
+- v1.0, the original public release of 13 July 2026 (`main` branch): [10.5281/zenodo.24737673](https://doi.org/10.5281/zenodo.24737673)
+
+The Zenodo records were created on 2 December 2026. The 13 July 2026 date of first disclosure rests on the commit history and the chronology below.
+
 ## Chronology
 
 - **13 July 2026.** This repository is created and the manuscript is made public (first commit [`5f00aa94bc`](https://github.com/ronut01/erdos-problem-1002-cauchy-limit/commit/5f00aa94bc6a725e8e93332e0d71b17752936100), 06:33 UTC). This is the first public disclosure of a proof of Erdős Problem 1002. The original release is kept unchanged on the `main` branch.
